@@ -11,6 +11,7 @@ A set of tutorials that will guide you through the whole OpenContrail submission
 7. Changing your change - how to upload new patchsets
 8. Final steps - what to do after successful merge
 9. Appendix - git-review tips and tricks
+10. How about becoming a reviewer?
 
 
 # Reviewer guide
